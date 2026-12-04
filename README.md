@@ -15,7 +15,7 @@
 
 **作者：爱芳乃岁岁年年**
 
-## **宣传支持：[OpenOrigin](https://openorigin.link/)**　感谢 O站 协助推广本插件。
+## **感谢支持：[OpenOrigin](https://openorigin.link/)**　感谢 O站 协助推广本插件。
 
 </div>
 
