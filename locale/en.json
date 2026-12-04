@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MOSS boot screen",
+    "description": "Plays a 550W / MOSS style boot sequence over the native DSH splash while the client starts. The sequence runs about 9.4 s and can be skipped with a click or any key; the soundtrack stops on every exit. Archive mode, reduced motion, sound and the voice line are switched under Settings, MOSS, and apply from the next launch. When the client fails to load, the sequence shows its FAIL STATE card instead."
+  }
+}

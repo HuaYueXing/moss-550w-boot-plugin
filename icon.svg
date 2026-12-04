@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="MOSS boot screen">
+  <circle cx="18" cy="18" r="13.5" fill="none" stroke="#ff2424" stroke-width="2"/>
+  <path d="M8.91 12.75 A10.5 10.5 0 0 1 27.09 12.75" fill="none" stroke="#ff2424" stroke-opacity="0.62" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M27.09 23.25 A10.5 10.5 0 0 1 8.91 23.25" fill="none" stroke="#ff2424" stroke-opacity="0.62" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="18" cy="18" r="3.2" fill="#ff2424"/>
+</svg>
