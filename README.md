@@ -17,6 +17,8 @@
 
 ## **感谢支持：[OpenOrigin](https://openorigin.link/)**　感谢 O站 协助推广本插件。
 
+<img src="MOSS.gif" width="720" alt="MOSS 开机序列动图">
+
 </div>
 
 ---
